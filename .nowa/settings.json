@@ -1,0 +1,11 @@
+{
+    "version": "3.6.5",
+    "app": {
+        "name": "cocktails",
+        "bundleId": "com.example.cocktails"
+    },
+    "main": {},
+    "experimental": {
+        "load_packages": true
+    }
+}
