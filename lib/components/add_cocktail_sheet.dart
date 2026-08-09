@@ -199,7 +199,7 @@ class _AddCocktailSheetState extends State<AddCocktailSheet> {
                     controller: _nameController,
                     decoration: InputDecoration(
                       labelText: 'Cocktail Name',
-                      hintText: 'e.g. Flory\'s Sunset, Passion Mojito...',
+                      hintText: 'e.g. Turtle House Sunset, Passion Mojito...',
                       prefixIcon: const Icon(Icons.local_bar),
                       filled: true,
                       fillColor: theme.colorScheme.surfaceContainerHighest

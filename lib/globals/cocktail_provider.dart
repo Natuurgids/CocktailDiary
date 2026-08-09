@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:cocktails/models/cocktail.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
-import 'package:cocktails/app_translations.dart';
 import 'package:cocktails/cocktail_data.dart';
+import 'package:cocktails/app_translations.dart';
 import 'package:provider/provider.dart';
 
 @NowaGenerated()
@@ -75,7 +75,7 @@ class CocktailProvider extends ChangeNotifier {
   }
 
   List<Cocktail> get filteredCocktails {
-    return allCocktails.where((cocktail) {
+    final list = allCocktails.where((cocktail) {
       if (_selectedCategory == 'Favorites') {
         if (!_favoriteIds.contains(cocktail.id)) {
           return false;
@@ -119,6 +119,18 @@ class CocktailProvider extends ChangeNotifier {
       }
       return true;
     }).toList();
+    if (_selectedCategory == 'All') {
+      list.sort((a, b) {
+        if (a.isPopular && !b.isPopular) {
+          return -1;
+        }
+        if (!a.isPopular && b.isPopular) {
+          return 1;
+        }
+        return 0;
+      });
+    }
+    return list;
   }
 
   int get readyToMakeCount {

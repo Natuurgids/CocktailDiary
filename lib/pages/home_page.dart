@@ -24,14 +24,15 @@ class _HomePageState extends State<HomePage> {
 
   final List<String> _categoryKeys = [
     'All',
+    'Popular',
     'Ready to Make',
+    'Favorites',
     'Custom',
     'Classics',
     'Tropical',
     'Martinis',
     'Refreshing',
     'Mocktails',
-    'Favorites',
   ];
 
   void _openIngredientSheet(BuildContext context) {
@@ -78,15 +79,48 @@ class _HomePageState extends State<HomePage> {
         title: Row(
           children: [
             Container(
-              padding: const EdgeInsets.all(8),
+              width: 44,
+              height: 44,
               decoration: BoxDecoration(
-                color: theme.colorScheme.primaryContainer,
                 shape: BoxShape.circle,
+                color: theme.colorScheme.primaryContainer,
+                border: Border.all(color: theme.colorScheme.primary, width: 2),
+                boxShadow: [
+                  BoxShadow(
+                    color: Colors.black.withValues(alpha: 0.15),
+                    blurRadius: 4,
+                  ),
+                ],
               ),
-              child: Icon(
-                Icons.menu_book,
-                color: theme.colorScheme.primary,
-                size: 22,
+              child: ClipOval(
+                child: Image.asset(
+                  'assets/TurtleHouse.png',
+                  width: 44,
+                  height: 44,
+                  fit: BoxFit.cover,
+                  errorBuilder: (context, error, stackTrace) => Image.asset(
+                    'TurtleHouse.png',
+                    width: 44,
+                    height: 44,
+                    fit: BoxFit.cover,
+                    errorBuilder: (context, err, stack) => Image.asset(
+                      'assets/TurtleHouse_1024.png',
+                      width: 44,
+                      height: 44,
+                      fit: BoxFit.cover,
+                      errorBuilder: (context, err2, stack2) => Container(
+                        width: 44,
+                        height: 44,
+                        color: theme.colorScheme.primaryContainer,
+                        child: Icon(
+                          Icons.local_bar,
+                          size: 22,
+                          color: theme.colorScheme.primary,
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
               ),
             ),
             const SizedBox(width: 12),

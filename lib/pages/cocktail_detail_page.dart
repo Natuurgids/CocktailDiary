@@ -113,7 +113,7 @@ class _CocktailDetailPageState extends State<CocktailDetailPage> {
                         ),
                         const SizedBox(height: 8),
                         Text(
-                          cocktail.name,
+                          provider.tr(cocktail.name),
                           style: const TextStyle(
                             color: Colors.white,
                             fontSize: 28,

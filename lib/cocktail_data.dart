@@ -40,6 +40,8 @@ class CocktailData {
         'Maraschino Liqueur',
         'Absinthe',
         'Peach Schnapps',
+        'Jägermeister',
+        'Apple Schnapps',
       ],
     ),
     IngredientCategory(
@@ -65,6 +67,7 @@ class CocktailData {
       ingredients: const [
         'Simple Syrup',
         'Honey Syrup',
+        'Honey-Ginger Syrup',
         'Agave Nectar',
         'Grenadine',
         'Orgeat (Almond Syrup)',
@@ -121,7 +124,7 @@ class CocktailData {
         ),
       ],
       instructions:
-          '\'1. Muddle fresh mint leaves gently with lime juice and simple syrup in a highball glass.\\n\'\'2. Fill glass with crushed ice.\\n\'\'3. Pour in white rum and stir gently.\\n\'\'4. Top with club soda and stir to combine ingredients.\'',
+          '1. Muddle fresh mint leaves gently with lime juice and simple syrup in a highball glass.\n2. Fill glass with crushed ice.\n3. Pour in white rum and stir gently.\n4. Top with club soda and stir to combine ingredients.',
       garnish:
           'Garnish with a slapped mint sprig and a fresh lime wheel on the rim.',
       isPopular: true,
@@ -145,7 +148,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Salt', amount: 'For rim'),
       ],
       instructions:
-          '\'1. Run a lime wedge around the outer rim of the glass and dip into coarse sea salt.\\n\'\'2. Add tequila, triple sec, fresh lime juice, and agave nectar into a shaker with ice.\\n\'\'3. Shake vigorously for 15 seconds until chilled.\\n\'\'4. Double strain into the prepared glass filled with fresh ice.\'',
+          '1. Run a lime wedge around the outer rim of the glass and dip into coarse sea salt.\n2. Add tequila, triple sec, fresh lime juice, and agave nectar into a shaker with ice.\n3. Shake vigorously for 15 seconds until chilled.\n4. Double strain into the prepared glass filled with fresh ice.',
       garnish: 'Garnish with a fresh lime wheel on the rim.',
       isPopular: true,
       tags: ['Citrus', 'Tequila', 'Mexican', 'Classic'],
@@ -171,7 +174,7 @@ class CocktailData {
         ),
       ],
       instructions:
-          '\'1. Place sugar cube in a rocks glass, saturate with Angostura bitters and add a splash of soda water.\\n\'\'2. Muddle until sugar is nearly dissolved.\\n\'\'3. Add a large ice cube and pour in half of the bourbon, stir smoothly.\\n\'\'4. Pour in remaining bourbon and stir again for 20 seconds.\'',
+          '1. Place sugar cube in a rocks glass, saturate with Angostura bitters and add a splash of soda water.\n2. Muddle until sugar is nearly dissolved.\n3. Add a large ice cube and pour in half of the bourbon, stir smoothly.\n4. Pour in remaining bourbon and stir again for 20 seconds.',
       garnish:
           'Express oils from an orange peel over the top and drop the twist into the glass.',
       isPopular: true,
@@ -197,7 +200,7 @@ class CocktailData {
         ),
       ],
       instructions:
-          '\'1. Brew a fresh shot of espresso coffee and let it cool slightly.\\n\'\'2. Add vodka, Kahlúa, simple syrup, and cooled espresso to a shaker packed with ice.\\n\'\'3. Shake hard and fast for 20 seconds to create a silky foam top.\\n\'\'4. Fine-strain into a chilled martini glass.\'',
+          '1. Brew a fresh shot of espresso coffee and let it cool slightly.\n2. Add vodka, Kahlúa, simple syrup, and cooled espresso to a shaker packed with ice.\n3. Shake hard and fast for 20 seconds to create a silky foam top.\n4. Fine-strain into a chilled martini glass.',
       garnish:
           'Float three coffee beans side-by-side in the center of the crema for health, wealth, and happiness.',
       isPopular: true,
@@ -217,7 +220,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Orange Slice / Peel', amount: '1 peel'),
       ],
       instructions:
-          '\'1. Add gin, Campari, and sweet vermouth to a mixing glass filled with ice.\\n\'\'2. Stir continuously for 30 seconds until well chilled and diluted.\\n\'\'3. Strain into a rocks glass over a fresh large ice cube.\'',
+          '1. Add gin, Campari, and sweet vermouth to a mixing glass filled with ice.\n2. Stir continuously for 30 seconds until well chilled and diluted.\n3. Strain into a rocks glass over a fresh large ice cube.',
       garnish:
           'Garnish with an orange peel express and twist or a fresh orange wheel.',
       isPopular: true,
@@ -241,7 +244,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Angostura Bitters', amount: '2 dashes'),
       ],
       instructions:
-          '\'1. Add bourbon, lemon juice, simple syrup, and egg white into shaker without ice.\\n\'\'2. Dry shake for 15 seconds to emulsify egg white.\\n\'\'3. Add ice and shake hard for another 15 seconds.\\n\'\'4. Double strain into a rocks glass filled with ice.\'',
+          '1. Add bourbon, lemon juice, simple syrup, and egg white into shaker without ice.\n2. Dry shake for 15 seconds to emulsify egg white.\n3. Add ice and shake hard for another 15 seconds.\n4. Double strain into a rocks glass filled with ice.',
       garnish:
           'Drop 2-3 drops of Angostura bitters on top of the foam and swirl gently with a cocktail pick.',
       isPopular: true,
@@ -261,7 +264,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Maraschino Cherry', amount: '1 cherry'),
       ],
       instructions:
-          '\'1. Combine white rum, pineapple juice, coconut cream, and lime juice in a blender with crushed ice.\\n\'\'2. Blend on high until completely smooth and creamy.\\n\'\'3. Pour into a tall hurricane glass.\'',
+          '1. Combine white rum, pineapple juice, coconut cream, and lime juice in a blender with crushed ice.\n2. Blend on high until completely smooth and creamy.\n3. Pour into a tall hurricane glass.',
       garnish:
           'Garnish with a pineapple wedge, maraschino cherry, and a mini paper umbrella.',
       isPopular: true,
@@ -284,7 +287,7 @@ class CocktailData {
         ),
       ],
       instructions:
-          '\'1. Fill a large wine glass to the top with fresh ice cubes.\\n\'\'2. Pour in Prosecco first, followed by Aperol.\\n\'\'3. Top with a splash of club soda and give a quick single stir.\'',
+          '1. Fill a large wine glass to the top with fresh ice cubes.\n2. Pour in Prosecco first, followed by Aperol.\n3. Top with a splash of club soda and give a quick single stir.',
       garnish: 'Garnish with a fresh, thick orange slice.',
       isPopular: true,
       tags: ['Sparkling', 'Italian', 'Aperitif', 'Low ABV'],
@@ -302,7 +305,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Simple Syrup', amount: '15 ml'),
       ],
       instructions:
-          '\'1. Add white rum, fresh lime juice, and simple syrup into a shaker filled with ice.\\n\'\'2. Shake vigorously for 15 seconds until ice-cold.\\n\'\'3. Double strain into a pre-chilled coupe glass.\'',
+          '1. Add white rum, fresh lime juice, and simple syrup into a shaker filled with ice.\n2. Shake vigorously for 15 seconds until ice-cold.\n3. Double strain into a pre-chilled coupe glass.',
       garnish: 'Garnish with a delicate lime wheel on the edge.',
       isPopular: true,
       tags: ['Rum', 'Citrus', 'Clean', 'Classic'],
@@ -324,7 +327,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Lime Juice', amount: '15 ml'),
       ],
       instructions:
-          '\'1. Combine vodka, triple sec, cranberry juice, and lime juice in shaker with ice.\\n\'\'2. Shake hard until chilled.\\n\'\'3. Fine strain into a chilled martini glass.\'',
+          '1. Combine vodka, triple sec, cranberry juice, and lime juice in shaker with ice.\n2. Shake hard until chilled.\n3. Fine strain into a chilled martini glass.',
       garnish: 'Flame an orange peel over the drink and drop it in.',
       isPopular: true,
       tags: ['Fruity', 'Modern', 'Glamorous', 'Pink'],
@@ -343,7 +346,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Lime Wheel / Wedge', amount: '1 wedge'),
       ],
       instructions:
-          '\'1. Fill a copper mug with crushed ice.\\n\'\'2. Pour in vodka and fresh lime juice.\\n\'\'3. Top up with cold ginger beer and stir gently to combine.\'',
+          '1. Fill a copper mug with crushed ice.\n2. Pour in vodka and fresh lime juice.\n3. Top up with cold ginger beer and stir gently to combine.',
       garnish: 'Garnish with a squeezed lime wedge and a fresh mint sprig.',
       isPopular: true,
       tags: ['Spicy', 'Ginger', 'Refreshing', 'Popular'],
@@ -362,7 +365,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Maraschino Cherry', amount: '1 cherry'),
       ],
       instructions:
-          '\'1. Add rye whiskey, sweet vermouth, and Angostura bitters into a mixing glass filled with ice.\\n\'\'2. Stir gently for 30 seconds until cold and smooth.\\n\'\'3. Strain into a chilled coupe or martini glass.\'',
+          '1. Add rye whiskey, sweet vermouth, and Angostura bitters into a mixing glass filled with ice.\n2. Stir gently for 30 seconds until cold and smooth.\n3. Strain into a chilled coupe or martini glass.',
       garnish: 'Garnish with a premium brandied or Luxardo cherry.',
       isPopular: true,
       tags: ['Whiskey', 'Elegant', 'Strong', 'Classic'],
@@ -384,7 +387,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Fresh Mint Leaves', amount: '1 sprig'),
       ],
       instructions:
-          '\'1. Fill a balloon Copa glass completely with large ice cubes.\\n\'\'2. Pour in gin over ice.\\n\'\'3. Slowly pour in premium tonic water down a bar spoon to keep carbonation.\\n\'\'4. Stir once gently from bottom to top.\'',
+          '1. Fill a balloon Copa glass completely with large ice cubes.\n2. Pour in gin over ice.\n3. Slowly pour in premium tonic water down a bar spoon to keep carbonation.\n4. Stir once gently from bottom to top.',
       garnish:
           'Decorate with lime wheels, fresh mint leaves, and optional juniper berries.',
       isPopular: true,
@@ -404,7 +407,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Prosecco / Champagne', amount: '60 ml'),
       ],
       instructions:
-          '\'1. Shake gin, fresh lemon juice, and simple syrup with ice in a cocktail shaker.\\n\'\'2. Strain into a tall champagne flute.\\n\'\'3. Top gently with chilled Prosecco or Champagne.\'',
+          '1. Shake gin, fresh lemon juice, and simple syrup with ice in a cocktail shaker.\n2. Strain into a tall champagne flute.\n3. Top gently with chilled Prosecco or Champagne.',
       garnish: 'Garnish with a long, thin lemon twist inside or on rim.',
       isPopular: false,
       tags: ['Sparkling', 'Elegant', 'Celebration', 'Classy'],
@@ -428,7 +431,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Maraschino Cherry', amount: '1 cherry'),
       ],
       instructions:
-          '\'1. Build directly in a highball or Collins glass with ice.\\n\'\'2. Pour gin, lemon juice, and simple syrup.\\n\'\'3. Stir well, then top up with club soda.\'',
+          '1. Build directly in a highball or Collins glass with ice.\n2. Pour gin, lemon juice, and simple syrup.\n3. Stir well, then top up with club soda.',
       garnish: 'Decorate with a lemon wheel and a maraschino cherry on a pick.',
       isPopular: true,
       tags: ['Citrus', 'Bubbly', 'Summer', 'Classic'],
@@ -448,7 +451,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Salt', amount: '1 pinch'),
       ],
       instructions:
-          '\'1. Rim highball glass with celery salt or rim spice mix.\\n\'\'2. Combine vodka, tomato juice, lemon juice, horseradish, Worcestershire, Tabasco, salt, and pepper in glass with ice.\\n\'\'3. Roll back and forth between two glasses with ice to mix without over-diluting.\'',
+          '1. Rim highball glass with celery salt or rim spice mix.\n2. Combine vodka, tomato juice, lemon juice, horseradish, Worcestershire, Tabasco, salt, and pepper in glass with ice.\n3. Roll back and forth between two glasses with ice to mix without over-diluting.',
       garnish:
           'Garnish with a fresh celery stalk, lemon wedge, and a green olive.',
       isPopular: true,
@@ -476,7 +479,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Fresh Mint Leaves', amount: '1 sprig'),
       ],
       instructions:
-          '\'1. Add white rum, triple sec, orgeat, and fresh lime juice into shaker with ice.\\n\'\'2. Shake vigorously and pour unstrained into a rocks glass filled with crushed ice.\\n\'\'3. Float dark rum gently on top of the crushed ice.\'',
+          '1. Add white rum, triple sec, orgeat, and fresh lime juice into shaker with ice.\n2. Shake vigorously and pour unstrained into a rocks glass filled with crushed ice.\n3. Float dark rum gently on top of the crushed ice.',
       garnish:
           'Garnish lavishly with a mint sprig and spent lime shell half resembling a tropical island.',
       isPopular: true,
@@ -498,7 +501,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Simple Syrup', amount: '20 ml'),
       ],
       instructions:
-          '\'1. Cut 1 fresh lime into small wedges and place into rocks glass.\\n\'\'2. Add simple syrup or 2 tsp sugar, and muddle firmly to release juice and lime oils.\\n\'\'3. Fill glass with crushed ice and pour Cachaça over the ice.\\n\'\'4. Stir thoroughly to disperse sugar and citrus.\'',
+          '1. Cut 1 fresh lime into small wedges and place into rocks glass.\n2. Add simple syrup or 2 tsp sugar, and muddle firmly to release juice and lime oils.\n3. Fill glass with crushed ice and pour Cachaça over the ice.\n4. Stir thoroughly to disperse sugar and citrus.',
       garnish: 'Garnish with a lime wedge on the side of the glass.',
       isPopular: true,
       tags: ['Brazilian', 'Lime', 'Tart', 'Classic'],
@@ -518,7 +521,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Egg White', amount: '1 white'),
       ],
       instructions:
-          '\'1. Add amaretto, bourbon, lemon juice, simple syrup, and egg white to shaker.\\n\'\'2. Dry shake without ice for 15 seconds.\\n\'\'3. Add ice and wet shake until well chilled.\\n\'\'4. Strain over fresh ice in a rocks glass.\'',
+          '1. Add amaretto, bourbon, lemon juice, simple syrup, and egg white to shaker.\n2. Dry shake without ice for 15 seconds.\n3. Add ice and wet shake until well chilled.\n4. Strain over fresh ice in a rocks glass.',
       garnish: 'Garnish with a maraschino cherry and lemon slice on a pick.',
       isPopular: true,
       tags: ['Sweet & Sour', 'Nutty', 'Smooth', 'Classic'],
@@ -537,7 +540,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Lime Wheel / Wedge', amount: '1 wedge'),
       ],
       instructions:
-          '\'1. Fill highball glass with ice cubes.\\n\'\'2. Pour cold ginger beer and lime juice into glass first.\\n\'\'3. Carefully float dark rum on top to create a two-toned stormy cloud effect.\'',
+          '1. Fill highball glass with ice cubes.\n2. Pour cold ginger beer and lime juice into glass first.\n3. Carefully float dark rum on top to create a two-toned stormy cloud effect.',
       garnish: 'Garnish with a fresh lime wedge on the rim.',
       isPopular: true,
       tags: ['Spicy', 'Rum', 'Bermudian', 'Refreshing'],
@@ -556,7 +559,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Green Olives', amount: '1-3 olives'),
       ],
       instructions:
-          '\'1. Add gin, dry vermouth, and orange bitters to a mixing glass filled with ice.\\n\'\'2. Stir briskly for 30 seconds until ice cold.\\n\'\'3. Fine strain into a frozen martini glass.\'',
+          '1. Add gin, dry vermouth, and orange bitters to a mixing glass filled with ice.\n2. Stir briskly for 30 seconds until ice cold.\n3. Fine strain into a frozen martini glass.',
       garnish:
           'Garnish with 3 green olives on a pick or an express lemon twist.',
       isPopular: true,
@@ -580,7 +583,7 @@ class CocktailData {
         ),
       ],
       instructions:
-          '\'1. Fill a balloon wine glass with ice.\\n\'\'2. Pour Limoncello, then add chilled Prosecco.\\n\'\'3. Top with a splash of soda water and stir gently.\'',
+          '1. Fill a balloon wine glass with ice.\n2. Pour Limoncello, then add chilled Prosecco.\n3. Top with a splash of soda water and stir gently.',
       garnish: 'Decorate with fresh lemon slices and a sprig of mint.',
       isPopular: true,
       tags: ['Citrus', 'Italian', 'Summer', 'Sweet'],
@@ -603,7 +606,7 @@ class CocktailData {
         const CocktailIngredient(name: 'Maraschino Cherry', amount: '1 cherry'),
       ],
       instructions:
-          '\'1. Pour tequila and orange juice into a highball glass filled with ice.\\n\'\'2. Slowly drizzle grenadine down the inside edge of glass.\\n\'\'3. Allow grenadine to sink to bottom without stirring, creating sunrise gradient.\'',
+          '1. Pour tequila and orange juice into a highball glass filled with ice.\n2. Slowly drizzle grenadine down the inside edge of glass.\n3. Allow grenadine to sink to bottom without stirring, creating sunrise gradient.',
       garnish: 'Garnish with an orange slice and maraschino cherry.',
       isPopular: true,
       tags: ['Colorful', 'Fruity', 'Tequila', 'Classic'],
@@ -625,7 +628,7 @@ class CocktailData {
         ),
       ],
       instructions:
-          '\'1. Combine bourbon, Campari, and sweet vermouth in a mixing glass with ice.\\n\'\'2. Stir for 30 seconds until fully chilled.\\n\'\'3. Strain into rocks glass with fresh ice.\'',
+          '1. Combine bourbon, Campari, and sweet vermouth in a mixing glass with ice.\n2. Stir for 30 seconds until fully chilled.\n3. Strain into rocks glass with fresh ice.',
       garnish: 'Garnish with an orange twist.',
       isPopular: false,
       tags: ['Whiskey', 'Bitter-Sweet', 'Sophisticated', 'Classic'],
@@ -651,10 +654,190 @@ class CocktailData {
         ),
       ],
       instructions:
-          '\'1. Muddle mint, lime juice, and simple syrup in a highball glass.\\n\'\'2. Pack glass with crushed ice.\\n\'\'3. Top up with cold club soda and stir thoroughly.\'',
+          '1. Muddle mint, lime juice, and simple syrup in a highball glass.\n2. Pack glass with crushed ice.\n3. Top up with cold club soda and stir thoroughly.',
       garnish: 'Garnish with mint sprig and lime wheels.',
       isPopular: true,
       tags: ['Non-Alcoholic', 'Refreshing', 'Minty', 'Zero-Proof'],
+    ),
+    Cocktail(
+      id: 'bees-knees',
+      name: 'Bees Knees',
+      imageUrl:
+          'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=600',
+      category: 'Classics',
+      glass: 'Coupe Glass',
+      ingredients: [
+        const CocktailIngredient(name: 'Gin', amount: '50 ml'),
+        const CocktailIngredient(name: 'Lemon Juice', amount: '25 ml'),
+        const CocktailIngredient(name: 'Honey Syrup', amount: '20 ml'),
+      ],
+      instructions:
+          '1. Add Gin, fresh lemon juice, and honey syrup into a shaker with ice.\n2. Shake vigorously until well chilled.\n3. Double strain into a chilled coupe glass.',
+      garnish: 'Garnish with a lemon twist or lemon wheel.',
+      isPopular: true,
+      tags: ['Gin', 'Honey', 'Citrus', 'Classic'],
+    ),
+    Cocktail(
+      id: 'jagerita',
+      name: 'Jägerita',
+      imageUrl:
+          'https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600',
+      category: 'Refreshing',
+      glass: 'Rocks Glass',
+      ingredients: [
+        const CocktailIngredient(name: 'Jägermeister', amount: '50 ml'),
+        const CocktailIngredient(
+          name: 'Triple Sec / Cointreau',
+          amount: '25 ml',
+        ),
+        const CocktailIngredient(name: 'Lime Juice', amount: '25 ml'),
+        const CocktailIngredient(name: 'Simple Syrup', amount: '15 ml'),
+      ],
+      instructions:
+          '1. Add Jägermeister, Triple Sec, fresh lime juice, and simple syrup to a shaker with ice.\n2. Shake well for 15 seconds.\n3. Strain into a rocks glass over fresh ice.',
+      garnish: 'Garnish with a lime wheel or wedge.',
+      isPopular: false,
+      tags: ['Herbal', 'Citrus', 'Jägermeister', 'Modern'],
+    ),
+    Cocktail(
+      id: 'surfer-on-acid',
+      name: 'Surfer on Acid',
+      imageUrl:
+          'https://images.unsplash.com/photo-1545454675-3531b543be5d?w=600',
+      category: 'Tropical',
+      glass: 'Highball Glass',
+      ingredients: [
+        const CocktailIngredient(name: 'Jägermeister', amount: '30 ml'),
+        const CocktailIngredient(name: 'Dark Rum', amount: '30 ml'),
+        const CocktailIngredient(name: 'Pineapple Juice', amount: '30 ml'),
+        const CocktailIngredient(
+          name: 'Orgeat (Almond Syrup)',
+          amount: '15 ml',
+        ),
+        const CocktailIngredient(name: 'Lime Juice', amount: '15 ml'),
+      ],
+      instructions:
+          '1. Fill a cocktail shaker with ice.\n2. Add Jägermeister, dark rum, pineapple juice, almond syrup, and lime juice.\n3. Shake hard and strain into a glass filled with crushed ice.',
+      garnish: 'Garnish with a pineapple wedge and a lime wheel.',
+      isPopular: false,
+      tags: ['Herbal', 'Tropical', 'Pineapple', 'Party'],
+    ),
+    Cocktail(
+      id: 'jungle-bird',
+      name: 'Jungle Bird',
+      imageUrl:
+          'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=600',
+      category: 'Tropical',
+      glass: 'Rocks Glass',
+      ingredients: [
+        const CocktailIngredient(name: 'Dark Rum', amount: '45 ml'),
+        const CocktailIngredient(name: 'Campari', amount: '20 ml'),
+        const CocktailIngredient(name: 'Pineapple Juice', amount: '45 ml'),
+        const CocktailIngredient(name: 'Lime Juice', amount: '15 ml'),
+        const CocktailIngredient(name: 'Simple Syrup', amount: '15 ml'),
+      ],
+      instructions:
+          '1. Add dark rum, Campari, pineapple juice, lime juice, and simple syrup into a shaker with ice.\n2. Shake until chilled.\n3. Strain into a rocks glass filled with fresh ice.',
+      garnish: 'Garnish with pineapple leaves and a lime wheel.',
+      isPopular: true,
+      tags: ['Tiki', 'Bitter-Sweet', 'Tropical', 'Rum'],
+    ),
+    Cocktail(
+      id: 'cuba-libre',
+      name: 'Cuba Libre',
+      imageUrl:
+          'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600',
+      category: 'Refreshing',
+      glass: 'Highball Glass',
+      ingredients: [
+        const CocktailIngredient(name: 'White Rum', amount: '50 ml'),
+        const CocktailIngredient(name: 'Cola', amount: '120 ml'),
+        const CocktailIngredient(name: 'Lime Juice', amount: '15 ml'),
+      ],
+      instructions:
+          '1. Fill a highball glass with ice.\n2. Squeeze lime juice into the glass.\n3. Add white rum and top up with cold cola.\n4. Stir gently.',
+      garnish: 'Garnish with fresh lime wedges.',
+      isPopular: true,
+      tags: ['Rum', 'Cola', 'Easy', 'Classic'],
+    ),
+    Cocktail(
+      id: 'penicillin',
+      name: 'Penicillin',
+      imageUrl:
+          'https://images.unsplash.com/photo-1609951651556-5334e2706168?w=600',
+      category: 'Classics',
+      glass: 'Rocks Glass',
+      ingredients: [
+        const CocktailIngredient(name: 'Scotch Whiskey', amount: '60 ml'),
+        const CocktailIngredient(name: 'Lemon Juice', amount: '22 ml'),
+        const CocktailIngredient(name: 'Honey-Ginger Syrup', amount: '20 ml'),
+      ],
+      instructions:
+          '1. Add Scotch whiskey, fresh lemon juice, and honey-ginger syrup into a shaker filled with ice.\n2. Shake vigorously until well chilled.\n3. Strain into a rocks glass over a large ice cube.',
+      garnish: 'Garnish with candied ginger or a lemon wheel.',
+      isPopular: true,
+      tags: ['Whiskey', 'Ginger', 'Smoky', 'Modern Classic'],
+    ),
+    Cocktail(
+      id: 'paloma',
+      name: 'Paloma',
+      imageUrl:
+          'https://images.unsplash.com/photo-1556881286-fc6915169721?w=600',
+      category: 'Refreshing',
+      glass: 'Highball Glass',
+      ingredients: [
+        const CocktailIngredient(name: 'Tequila', amount: '50 ml'),
+        const CocktailIngredient(name: 'Lime Juice', amount: '15 ml'),
+        const CocktailIngredient(name: 'Simple Syrup', amount: '10 ml'),
+        const CocktailIngredient(name: 'Grapefruit Juice', amount: '60 ml'),
+        const CocktailIngredient(name: 'Club Soda', amount: '60 ml'),
+      ],
+      instructions:
+          '1. Rim a highball glass with salt.\n2. Add tequila, lime juice, simple syrup, and grapefruit juice with ice.\n3. Top with club soda and stir gently.',
+      garnish: 'Garnish with a fresh grapefruit wedge or lime slice.',
+      isPopular: true,
+      tags: ['Tequila', 'Grapefruit', 'Refreshing', 'Mexican'],
+    ),
+    Cocktail(
+      id: 'sex-on-the-beach',
+      name: 'Sex on the Beach',
+      imageUrl:
+          'https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600',
+      category: 'Tropical',
+      glass: 'Highball Glass',
+      ingredients: [
+        const CocktailIngredient(name: 'Vodka', amount: '40 ml'),
+        const CocktailIngredient(name: 'Peach Schnapps', amount: '20 ml'),
+        const CocktailIngredient(name: 'Orange Juice', amount: '40 ml'),
+        const CocktailIngredient(name: 'Cranberry Juice', amount: '40 ml'),
+      ],
+      instructions:
+          '1. Fill a highball glass with ice.\n2. Pour vodka, peach schnapps, and orange juice.\n3. Top with cranberry juice for a layered effect.',
+      garnish: 'Garnish with an orange slice and a maraschino cherry.',
+      isPopular: true,
+      tags: ['Fruity', 'Vodka', 'Sweet', 'Party'],
+    ),
+    Cocktail(
+      id: 'appletini',
+      name: 'Appletini',
+      imageUrl:
+          'https://images.unsplash.com/photo-1545454675-3531b543be5d?w=600',
+      category: 'Martinis',
+      glass: 'Martini Glass',
+      ingredients: [
+        const CocktailIngredient(name: 'Vodka', amount: '40 ml'),
+        const CocktailIngredient(name: 'Apple Schnapps', amount: '15 ml'),
+        const CocktailIngredient(
+          name: 'Triple Sec / Cointreau',
+          amount: '15 ml',
+        ),
+        const CocktailIngredient(name: 'Lemon Juice', amount: '15 ml'),
+      ],
+      instructions:
+          '1. Add vodka, apple schnapps, triple sec, and fresh lemon juice to a shaker filled with ice.\n2. Shake hard for 15 seconds.\n3. Fine strain into a chilled martini glass.',
+      garnish: 'Garnish with a thin green apple slice.',
+      isPopular: true,
+      tags: ['Apple', 'Martini', 'Sweet & Sour', 'Crisp'],
     ),
   ];
 

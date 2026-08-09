@@ -72,12 +72,12 @@ class _SplashScreenState extends State<SplashScreen> {
                 child: ClipRRect(
                   borderRadius: BorderRadius.circular(100),
                   child: Image.asset(
-                    'assets/Flory.png',
+                    'assets/TurtleHouse.png',
                     width: 140,
                     height: 140,
                     fit: BoxFit.cover,
                     errorBuilder: (context, error, stackTrace) => Image.asset(
-                      'assets/flory.png',
+                      'TurtleHouse.png',
                       width: 140,
                       height: 140,
                       fit: BoxFit.cover,
@@ -123,7 +123,7 @@ class _SplashScreenState extends State<SplashScreen> {
               ),
               const SizedBox(height: 16),
               Text(
-                'Loading Flory\'s Recipes...',
+                'Loading Turtle House Cocktails...',
                 style: theme.textTheme.bodySmall?.copyWith(
                   color: theme.colorScheme.outline,
                   letterSpacing: 0.5,
