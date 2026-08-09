@@ -9,6 +9,26 @@
             "deps": [
                 "lib/pages/home_page.dart"
             ]
+        },
+        {
+            "x": 973,
+            "y": 200,
+            "w": 393,
+            "h": 808,
+            "widget": "const CocktailDetailPage()",
+            "deps": [
+                "lib/pages/cocktail_detail_page.dart"
+            ]
+        },
+        {
+            "x": 1446,
+            "y": 200,
+            "w": 393,
+            "h": 808,
+            "widget": "const SplashScreen()",
+            "deps": [
+                "lib/pages/splash_screen.dart"
+            ]
         }
     ]
 }

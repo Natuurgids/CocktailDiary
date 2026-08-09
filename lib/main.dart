@@ -1,8 +1,9 @@
-import 'package:flutter/material.dart';
-import 'package:nowa_runtime/nowa_runtime.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:nowa_runtime/nowa_runtime.dart';
+import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:cocktails/globals/app_state.dart';
+import 'package:cocktails/globals/cocktail_provider.dart';
 import 'package:cocktails/globals/router.dart';
 
 @NowaGenerated()
@@ -18,7 +19,7 @@ main() async {
 
 @NowaGenerated({'visibleInNowa': false})
 class MyApp extends StatelessWidget {
-  @NowaGenerated()
+  @NowaGenerated({'loader': 'auto-constructor'})
   const MyApp({super.key});
 
   @override
@@ -26,8 +27,12 @@ class MyApp extends StatelessWidget {
     return MultiProvider(
       providers: [
         ChangeNotifierProvider<AppState>(create: (context) => AppState()),
+        ChangeNotifierProvider<CocktailProvider>(
+          create: (context) => CocktailProvider(),
+        ),
       ],
       builder: (context, child) => MaterialApp.router(
+        debugShowCheckedModeBanner: false,
         theme: AppState.of(context).theme,
         routerConfig: appRouter,
       ),
