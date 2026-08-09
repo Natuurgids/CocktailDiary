@@ -4,6 +4,7 @@ import 'package:cocktails/extra_cocktails1.dart';
 import 'package:cocktails/extra_cocktails2.dart';
 import 'package:cocktails/extra_cocktails3.dart';
 import 'package:cocktails/extra_cocktails4.dart';
+import 'package:cocktails/tequila_cocktails.dart';
 import 'package:cocktails/models/cocktail_ingredient.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
 
@@ -112,6 +113,7 @@ class CocktailData {
     ...ExtraCocktails2.list,
     ...ExtraCocktails3.list,
     ...ExtraCocktails4.list,
+    ...TequilaCocktails.list,
   ];
 
   static final List<Cocktail> _baseCocktails = [
