@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
 import 'package:cocktails/components/ingredient_selector_sheet.dart';
 import 'package:cocktails/components/add_cocktail_sheet.dart';
+import 'package:cocktails/components/bar_config_sheet.dart';
 import 'package:cocktails/globals/cocktail_provider.dart';
 import 'package:cocktails/globals/app_constants.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -52,6 +53,15 @@ class _HomePageState extends State<HomePage> {
       isScrollControlled: true,
       backgroundColor: Colors.transparent,
       builder: (context) => const AddCocktailSheet(),
+    );
+  }
+
+  void _openBarConfigSheet(BuildContext context) {
+    showModalBottomSheet(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Colors.transparent,
+      builder: (context) => const BarConfigSheet(),
     );
   }
 
@@ -126,7 +136,7 @@ class _HomePageState extends State<HomePage> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        AppConstants.barName,
+                        provider.barName,
                         style: theme.textTheme.titleLarge?.copyWith(
                           fontWeight: FontWeight.bold,
                         ),
@@ -141,7 +151,7 @@ class _HomePageState extends State<HomePage> {
                           ),
                           const SizedBox(width: 4),
                           Text(
-                            AppConstants.barLocationHeader,
+                            provider.barLocationHeader,
                             style: theme.textTheme.bodyMedium?.copyWith(
                               color: theme.colorScheme.primary,
                               fontWeight: FontWeight.w600,
@@ -151,6 +161,14 @@ class _HomePageState extends State<HomePage> {
                       ),
                     ],
                   ),
+                ),
+                IconButton(
+                  icon: Icon(Icons.tune, color: theme.colorScheme.primary),
+                  tooltip: 'Configure Bar Details',
+                  onPressed: () {
+                    Navigator.pop(context);
+                    _openBarConfigSheet(context);
+                  },
                 ),
               ],
             ),
@@ -198,7 +216,7 @@ class _HomePageState extends State<HomePage> {
                         ),
                         const SizedBox(height: 4),
                         Text(
-                          AppConstants.barAddress,
+                          provider.barAddress,
                           style: theme.textTheme.bodyMedium?.copyWith(
                             fontWeight: FontWeight.w600,
                             height: 1.3,
@@ -213,7 +231,7 @@ class _HomePageState extends State<HomePage> {
             const SizedBox(height: 12),
             InkWell(
               onTap: () async {
-                final Uri websiteUri = Uri.parse(AppConstants.barWebsiteUrl);
+                final Uri websiteUri = Uri.parse(provider.barWebsiteUrl);
                 try {
                   await launchUrl(
                     websiteUri,
@@ -264,7 +282,7 @@ class _HomePageState extends State<HomePage> {
                           ),
                           const SizedBox(height: 4),
                           Text(
-                            AppConstants.barWebsiteUrl,
+                            provider.barWebsiteUrl,
                             style: theme.textTheme.bodyMedium?.copyWith(
                               fontWeight: FontWeight.w600,
                               color: theme.colorScheme.primary,
@@ -281,6 +299,30 @@ class _HomePageState extends State<HomePage> {
                     ),
                   ],
                 ),
+              ),
+            ),
+            const SizedBox(height: 12),
+            SizedBox(
+              width: double.infinity,
+              child: OutlinedButton.icon(
+                style: OutlinedButton.styleFrom(
+                  padding: const EdgeInsets.symmetric(vertical: 12),
+                  side: BorderSide(
+                    color: theme.colorScheme.primary.withValues(alpha: 0.5),
+                  ),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(14),
+                  ),
+                ),
+                icon: const Icon(Icons.edit_note, size: 20),
+                label: const Text(
+                  'Change Bar Details & Constants',
+                  style: TextStyle(fontWeight: FontWeight.bold),
+                ),
+                onPressed: () {
+                  Navigator.pop(context);
+                  _openBarConfigSheet(context);
+                },
               ),
             ),
             const SizedBox(height: 20),
@@ -307,7 +349,7 @@ class _HomePageState extends State<HomePage> {
                     ),
                     onPressed: () async {
                       final Uri googleMapsUri = Uri.parse(
-                        AppConstants.barDirectionsUrl,
+                        provider.barDirectionsUrl,
                       );
                       try {
                         await launchUrl(
@@ -341,9 +383,7 @@ class _HomePageState extends State<HomePage> {
                       ),
                     ),
                     onPressed: () async {
-                      final Uri reviewUri = Uri.parse(
-                        AppConstants.barReviewUrl,
-                      );
+                      final Uri reviewUri = Uri.parse(provider.barReviewUrl);
                       try {
                         await launchUrl(
                           reviewUri,
@@ -376,9 +416,7 @@ class _HomePageState extends State<HomePage> {
                       ),
                     ),
                     onPressed: () async {
-                      final Uri websiteUri = Uri.parse(
-                        AppConstants.barWebsiteUrl,
-                      );
+                      final Uri websiteUri = Uri.parse(provider.barWebsiteUrl);
                       try {
                         await launchUrl(
                           websiteUri,
@@ -553,6 +591,15 @@ class _HomePageState extends State<HomePage> {
                   ),
                 )
                 .toList(),
+          ),
+          IconButton(
+            tooltip: 'Bar Configuration',
+            onPressed: () => _openBarConfigSheet(context),
+            icon: Icon(
+              Icons.tune,
+              color: theme.colorScheme.primary,
+              size: 22,
+            ),
           ),
           IconButton(
             tooltip: provider.tr('addCocktail'),

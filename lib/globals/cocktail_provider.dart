@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:cocktails/models/cocktail.dart';
+import 'package:cocktails/globals/app_constants.dart';
 import 'package:nowa_runtime/nowa_runtime.dart';
 import 'package:cocktails/cocktail_data.dart';
 import 'package:cocktails/app_translations.dart';
@@ -33,6 +34,42 @@ class CocktailProvider extends ChangeNotifier {
   bool _pantryOnly = false;
 
   String _currentLanguage = 'en';
+
+  String _barName = AppConstants.barName;
+
+  String _barLocationHeader = AppConstants.barLocationHeader;
+
+  String _barAddress = AppConstants.barAddress;
+
+  String _barWebsiteUrl = AppConstants.barWebsiteUrl;
+
+  String _barReviewUrl = AppConstants.barReviewUrl;
+
+  String _barDirectionsUrl = AppConstants.barDirectionsUrl;
+
+  String get barName {
+    return _barName;
+  }
+
+  String get barLocationHeader {
+    return _barLocationHeader;
+  }
+
+  String get barAddress {
+    return _barAddress;
+  }
+
+  String get barWebsiteUrl {
+    return _barWebsiteUrl;
+  }
+
+  String get barReviewUrl {
+    return _barReviewUrl;
+  }
+
+  String get barDirectionsUrl {
+    return _barDirectionsUrl;
+  }
 
   Set<String> get selectedIngredients {
     return _selectedIngredients;
@@ -148,6 +185,33 @@ class CocktailProvider extends ChangeNotifier {
       _currentLanguage = langCode;
       notifyListeners();
     }
+  }
+
+  void updateBarConfig({
+    required String barName,
+    required String barLocationHeader,
+    required String barAddress,
+    required String barWebsiteUrl,
+    required String barReviewUrl,
+    required String barDirectionsUrl,
+  }) {
+    _barName = barName.trim();
+    _barLocationHeader = barLocationHeader.trim();
+    _barAddress = barAddress.trim();
+    _barWebsiteUrl = barWebsiteUrl.trim();
+    _barReviewUrl = barReviewUrl.trim();
+    _barDirectionsUrl = barDirectionsUrl.trim();
+    notifyListeners();
+  }
+
+  void resetBarConfig() {
+    _barName = AppConstants.barName;
+    _barLocationHeader = AppConstants.barLocationHeader;
+    _barAddress = AppConstants.barAddress;
+    _barWebsiteUrl = AppConstants.barWebsiteUrl;
+    _barReviewUrl = AppConstants.barReviewUrl;
+    _barDirectionsUrl = AppConstants.barDirectionsUrl;
+    notifyListeners();
   }
 
   String tr(String key, [Map<String, String>? args]) {
