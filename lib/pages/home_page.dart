@@ -105,12 +105,16 @@ class _HomePageState extends State<HomePage> {
                   ),
                   child: ClipOval(
                     child: Image.asset(
-                      'assets/TurtleHouse.png',
+                      'assets/Flory.png',
                       fit: BoxFit.cover,
-                      errorBuilder: (context, err, stack) => Icon(
-                        Icons.local_bar,
-                        color: theme.colorScheme.primary,
-                        size: 28,
+                      errorBuilder: (context, err, stack) => Image.asset(
+                        'assets/flory.png',
+                        fit: BoxFit.cover,
+                        errorBuilder: (context, err2, stack2) => Icon(
+                          Icons.local_bar,
+                          color: theme.colorScheme.primary,
+                          size: 28,
+                        ),
                       ),
                     ),
                   ),
@@ -442,17 +446,17 @@ class _HomePageState extends State<HomePage> {
                   ),
                   child: ClipOval(
                     child: Image.asset(
-                      'assets/TurtleHouse.png',
+                      'assets/Flory.png',
                       width: 44,
                       height: 44,
                       fit: BoxFit.cover,
                       errorBuilder: (context, error, stackTrace) => Image.asset(
-                        'TurtleHouse.png',
+                        'assets/flory.png',
                         width: 44,
                         height: 44,
                         fit: BoxFit.cover,
                         errorBuilder: (context, err, stack) => Image.asset(
-                          'assets/TurtleHouse_1024.png',
+                          'Flory.png',
                           width: 44,
                           height: 44,
                           fit: BoxFit.cover,

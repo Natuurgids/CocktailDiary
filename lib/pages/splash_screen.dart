@@ -72,23 +72,29 @@ class _SplashScreenState extends State<SplashScreen> {
                 child: ClipRRect(
                   borderRadius: BorderRadius.circular(100),
                   child: Image.asset(
-                    'assets/TurtleHouse.png',
+                    'assets/Flory.png',
                     width: 140,
                     height: 140,
                     fit: BoxFit.cover,
                     errorBuilder: (context, error, stackTrace) => Image.asset(
-                      'TurtleHouse.png',
+                      'assets/flory.png',
                       width: 140,
                       height: 140,
                       fit: BoxFit.cover,
-                      errorBuilder: (context, err, stack) => Container(
+                      errorBuilder: (context, err, stack) => Image.asset(
+                        'Flory.png',
                         width: 140,
                         height: 140,
-                        color: theme.colorScheme.primary,
-                        child: Icon(
-                          Icons.local_bar,
-                          size: 64,
-                          color: theme.colorScheme.onPrimary,
+                        fit: BoxFit.cover,
+                        errorBuilder: (context, err2, stack2) => Container(
+                          width: 140,
+                          height: 140,
+                          color: theme.colorScheme.primary,
+                          child: Icon(
+                            Icons.local_bar,
+                            size: 64,
+                            color: theme.colorScheme.onPrimary,
+                          ),
                         ),
                       ),
                     ),
@@ -123,7 +129,7 @@ class _SplashScreenState extends State<SplashScreen> {
               ),
               const SizedBox(height: 16),
               Text(
-                'Loading Turtle House Cocktails...',
+                'Loading Flory\'s Cocktail Diary...',
                 style: theme.textTheme.bodySmall?.copyWith(
                   color: theme.colorScheme.outline,
                   letterSpacing: 0.5,
