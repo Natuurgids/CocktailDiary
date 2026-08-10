@@ -1,5 +1,6 @@
 import 'package:cocktails/ingredient_category.dart';
 import 'package:cocktails/models/cocktail.dart';
+import 'package:cocktails/the8_rooftop_cocktails.dart';
 import 'package:cocktails/extra_cocktails1.dart';
 import 'package:cocktails/extra_cocktails2.dart';
 import 'package:cocktails/extra_cocktails3.dart';
@@ -108,6 +109,7 @@ class CocktailData {
   ];
 
   static final List<Cocktail> cocktails = [
+    ...The8RooftopCocktails.list,
     ..._baseCocktails,
     ...ExtraCocktails1.list,
     ...ExtraCocktails2.list,

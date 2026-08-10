@@ -3,6 +3,7 @@ import 'package:nowa_runtime/nowa_runtime.dart';
 import 'package:cocktails/components/ingredient_selector_sheet.dart';
 import 'package:cocktails/components/add_cocktail_sheet.dart';
 import 'package:cocktails/globals/cocktail_provider.dart';
+import 'package:cocktails/globals/app_constants.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:cocktails/app_translations.dart';
 import 'package:cocktails/components/cocktail_card.dart';
@@ -125,7 +126,7 @@ class _HomePageState extends State<HomePage> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        provider.tr('turtleHouseBar'),
+                        AppConstants.barName,
                         style: theme.textTheme.titleLarge?.copyWith(
                           fontWeight: FontWeight.bold,
                         ),
@@ -140,7 +141,7 @@ class _HomePageState extends State<HomePage> {
                           ),
                           const SizedBox(width: 4),
                           Text(
-                            provider.tr('barLocationHeader'),
+                            AppConstants.barLocationHeader,
                             style: theme.textTheme.bodyMedium?.copyWith(
                               color: theme.colorScheme.primary,
                               fontWeight: FontWeight.w600,
@@ -197,7 +198,7 @@ class _HomePageState extends State<HomePage> {
                         ),
                         const SizedBox(height: 4),
                         Text(
-                          provider.tr('turtleHouseAddress'),
+                          AppConstants.barAddress,
                           style: theme.textTheme.bodyMedium?.copyWith(
                             fontWeight: FontWeight.w600,
                             height: 1.3,
@@ -212,9 +213,7 @@ class _HomePageState extends State<HomePage> {
             const SizedBox(height: 12),
             InkWell(
               onTap: () async {
-                final Uri websiteUri = Uri.parse(
-                  'https://www.turtlehousebg.com/',
-                );
+                final Uri websiteUri = Uri.parse(AppConstants.barWebsiteUrl);
                 try {
                   await launchUrl(
                     websiteUri,
@@ -265,7 +264,7 @@ class _HomePageState extends State<HomePage> {
                           ),
                           const SizedBox(height: 4),
                           Text(
-                            'https://www.turtlehousebg.com/',
+                            AppConstants.barWebsiteUrl,
                             style: theme.textTheme.bodyMedium?.copyWith(
                               fontWeight: FontWeight.w600,
                               color: theme.colorScheme.primary,
@@ -308,7 +307,7 @@ class _HomePageState extends State<HomePage> {
                     ),
                     onPressed: () async {
                       final Uri googleMapsUri = Uri.parse(
-                        'https://www.google.com/maps/search/?api=1&query=Turtle+House+Bar+Plovdiv+Bulgaria',
+                        AppConstants.barDirectionsUrl,
                       );
                       try {
                         await launchUrl(
@@ -343,7 +342,7 @@ class _HomePageState extends State<HomePage> {
                     ),
                     onPressed: () async {
                       final Uri reviewUri = Uri.parse(
-                        'https://www.google.com/maps/search/?api=1&query=Turtle+House+Bar+Plovdiv+Bulgaria',
+                        AppConstants.barReviewUrl,
                       );
                       try {
                         await launchUrl(
@@ -378,7 +377,7 @@ class _HomePageState extends State<HomePage> {
                     ),
                     onPressed: () async {
                       final Uri websiteUri = Uri.parse(
-                        'https://www.turtlehousebg.com/',
+                        AppConstants.barWebsiteUrl,
                       );
                       try {
                         await launchUrl(
